@@ -25,7 +25,7 @@
  *                 kind   review(후기) | notice(공지) | news(기사) | info(소개) / date  글 작성일 YYYY-MM-DD (선택)
  */
 window.NADRI_EVENTS = {
-  updatedAt: "2026-11-22",
+  updatedAt: "2026-11-29",
   events: [
     {
       id: "20260524-gcm-pizza",
@@ -74,7 +74,6 @@ window.NADRI_EVENTS = {
       price: "무료",
       applyHow: "사전 신청 없이 현장 접수",
       summary: "가족이 전시실과 야외전시장을 돌며 주제별 활동지(1장 약 30분)를 푸는 자율 탐방 프로그램. 하루 2장까지 받을 수 있고, 2장을 완성하면 기념품을 준다. 11월 남은 날짜는 14·15·21·22·28·29일.",
-      pick: true,
       url: "https://www.nfm.go.kr/kids/nfmkid/education/selectEducation.do?e_seq=13918&pageIndex=1&subType=I",
       links: [
         {"title": "국립민속박물관 아이랑 갔다가 무료 체험 발견, 찾아라 민속! 활동지 풀면 선물 받아요", "url": "https://blog.naver.com/san-bom/224286476206", "source": "네이버 블로그", "kind": "review", "date": "2026-05-15"}
@@ -134,6 +133,20 @@ window.NADRI_EVENTS = {
       summary: "동화 『신데렐라』를 배우들이 노래와 함께 들려주는 50분짜리 어린이 라이브 뮤지컬. 11/29(일)이 마지막 공연이다.",
       url: "https://nol.yanolja.com/ticket/products/26012894",
       checkedAt: "2026-11-22"
+    },
+    {
+      id: "20261113-botanic-winter-exhibit",
+      title: "서울식물원 겨울전시 '겨울과 식물사이'",
+      category: "exhibit",
+      sido: "서울", city: "강서구", near: false,
+      place: "서울식물원 전시온실 (열대관 '오늘, 난', 지중해관 '겨울의 축복')",
+      start: "2026-11-13", end: "2027-01-31",
+      price: "전시온실 입장권 성인 5,000원 (씨앗도서관 겨울전시 12/1~2/28는 무료)",
+      summary: "온실 안을 국산 포인세티아 300여 그루로 꾸민 크리스마스 정원과 열대 난초 포토존을 둘러보는 겨울 전시. 식물문화센터 씨앗도서관에서는 씨앗·열매로 만든 크리스마스 장식을 보고 QR 영상으로 소품 만들기를 따라 해 볼 수 있다.",
+      pick: true,
+      url: "https://mediahub.seoul.go.kr/archives/2020083",
+      note: "서울시 미디어허브 안내 기사 링크. 운영시간·휴관일은 서울식물원 누리집 확인",
+      checkedAt: "2026-11-29"
     },
     {
       id: "20261113-toy-music-festival",
@@ -354,7 +367,6 @@ window.NADRI_EVENTS = {
       applyEnd: "2026-11-27T17:00",
       applyHow: "NOL티켓 단독 판매, 토요일 공연은 전날 17시까지 예매",
       summary: "용인문화재단의 어린이 해설 클래식 시리즈 하반기 마지막 회차. 아이들이 공연장에서 해설과 함께 클래식 연주를 듣는다. 11월 회차의 곡과 주제는 예매 페이지에 나와 있지 않다.",
-      pick: true,
       url: "https://nol.yanolja.com/ticket/products/26008730",
       checkedAt: "2026-11-22"
     },
@@ -385,8 +397,23 @@ window.NADRI_EVENTS = {
       price: "전석 40,000원 (기본할인 22,000원)",
       applyHow: "NOL티켓 예매 (11/12 확인 때 '예매대기' 상태, 예매 오픈일은 페이지에 없음)",
       summary: "안데르센 동화 『성냥팔이 소녀』를 옮긴 겨울 가족 뮤지컬. 집 가까운 성남아트센터에서 연말 분위기의 공연을 본다.",
+      pick: true,
       url: "https://nol.yanolja.com/ticket/products/26014948",
       checkedAt: "2026-11-12"
+    },
+    {
+      id: "20261206-suwon-christmas-tree-lighting",
+      title: "2026 성탄트리 점등식 (수원)",
+      category: "local",
+      sido: "경기", city: "수원시 장안구", near: true,
+      place: "수원KT위즈파크 앞 (트리 설치: 장안구청사거리 교통섬)",
+      start: "2026-12-06",
+      time: "16:40~18:00 (행사 개요에는 17:00 시작으로 표기)",
+      age: "누구나",
+      price: "무료",
+      summary: "버스킹 사전공연, 경기소년소녀합창단 공연을 보고 다 함께 대형 성탄트리에 불을 켜는 행사. 참석 시민 100명에게 점등식용 대형 야광봉을 나눠 준다.",
+      url: "https://www.suwon.go.kr/culture/ingCultureView.do?ctrSeqNo=2194",
+      checkedAt: "2026-11-29"
     },
     {
       id: "20261212-clap-picturebook-concert",
@@ -404,6 +431,21 @@ window.NADRI_EVENTS = {
       summary: "그림책을 음악과 함께 읽어 주는 어린이 콘서트. 아이들이 그림책 이야기를 연주와 노래로 듣는다.",
       url: "https://nol.yanolja.com/ticket/products/26002894",
       checkedAt: "2026-11-22"
+    },
+    {
+      id: "20261219-suma-winter-festival",
+      title: "2026 SUMA 윈터 페스티벌",
+      category: "show",
+      sido: "경기", city: "수원시 팔달구", near: true,
+      place: "수원시립미술관 로비",
+      start: "2026-12-19",
+      time: "14:00~15:00",
+      age: "온 가족 (연령 제한 안내 없음)",
+      price: "무료",
+      applyHow: "사전 예약 없이 현장 참여",
+      summary: "재즈 보컬리스트 조운과 연주자들이 뉴올리언스 스타일 재즈를 들려주는 무료 가족 공연. 화성행궁 나들이와 함께 미술관 로비에서 연말 음악을 듣는다.",
+      url: "https://www.suwon.go.kr/culture/ingCultureView.do?ctrSeqNo=2195",
+      checkedAt: "2026-11-29"
     }
   ]
 };
