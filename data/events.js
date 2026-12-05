@@ -25,7 +25,7 @@
  *                 kind   review(후기) | notice(공지) | news(기사) | info(소개) / date  글 작성일 YYYY-MM-DD (선택)
  */
 window.NADRI_EVENTS = {
-  updatedAt: "2026-11-29",
+  updatedAt: "2026-12-06",
   events: [
     {
       id: "20260524-gcm-pizza",
@@ -143,7 +143,6 @@ window.NADRI_EVENTS = {
       start: "2026-11-13", end: "2027-01-31",
       price: "전시온실 입장권 성인 5,000원 (씨앗도서관 겨울전시 12/1~2/28는 무료)",
       summary: "온실 안을 국산 포인세티아 300여 그루로 꾸민 크리스마스 정원과 열대 난초 포토존을 둘러보는 겨울 전시. 식물문화센터 씨앗도서관에서는 씨앗·열매로 만든 크리스마스 장식을 보고 QR 영상으로 소품 만들기를 따라 해 볼 수 있다.",
-      pick: true,
       url: "https://mediahub.seoul.go.kr/archives/2020083",
       note: "서울시 미디어허브 안내 기사 링크. 운영시간·휴관일은 서울식물원 누리집 확인",
       checkedAt: "2026-11-29"
@@ -386,6 +385,21 @@ window.NADRI_EVENTS = {
       checkedAt: "2026-11-22"
     },
     {
+      id: "20261201-christmas-daesodong-suwon",
+      title: "어린이뮤지컬 크리스마스대소동 (수원)",
+      category: "show",
+      sido: "경기", city: "수원시 팔달구", near: true,
+      place: "KBS수원아트홀",
+      start: "2026-12-01", end: "2026-12-27",
+      time: "주말 11:00, 13:00 (50분) / 12/24 15:00, 12/25 10:30·12:00·13:30·15:00 추가",
+      age: "24개월 이상",
+      price: "전석 35,000원 (기본할인 20,000원)",
+      applyHow: "NOL티켓 예매. 월~토 공연은 전날 17시, 일요일 공연은 전날 11시까지",
+      summary: "크리스마스를 소재로 한 50분짜리 어린이 뮤지컬. 성탄 주간에는 추가 회차가 있다.",
+      url: "https://nol.yanolja.com/ticket/products/26015563",
+      checkedAt: "2026-12-06"
+    },
+    {
       id: "20261205-matchgirl-seongnam",
       title: "2026 겨울특집 가족 뮤지컬 〈성냥팔이소녀〉 - 성남",
       category: "show",
@@ -397,7 +411,6 @@ window.NADRI_EVENTS = {
       price: "전석 40,000원 (기본할인 22,000원)",
       applyHow: "NOL티켓 예매 (11/12 확인 때 '예매대기' 상태, 예매 오픈일은 페이지에 없음)",
       summary: "안데르센 동화 『성냥팔이 소녀』를 옮긴 겨울 가족 뮤지컬. 집 가까운 성남아트센터에서 연말 분위기의 공연을 본다.",
-      pick: true,
       url: "https://nol.yanolja.com/ticket/products/26014948",
       checkedAt: "2026-11-12"
     },
@@ -416,6 +429,20 @@ window.NADRI_EVENTS = {
       checkedAt: "2026-11-29"
     },
     {
+      id: "20261211-seoul-winter-festival",
+      title: "2026 서울윈터페스티벌",
+      category: "festival",
+      sido: "서울", city: "종로구·중구 일대", near: false,
+      place: "광화문광장, 청계천, 서울광장, DDP, 보신각, 뚝섬한강공원",
+      start: "2026-12-11", end: "2027-01-31",
+      time: "통합 개막식 12/12(토) 18:00 광화문광장",
+      summary: "52일간 서울 도심 곳곳에서 열리는 겨울 축제. 개막식에서는 빛 퍼레이드와 점등식을 보고, 기간 중에는 청계천 서울빛초롱축제(포켓몬·쿠키런 빛 조형물), 광화문 마켓(12/11~1/10), 한강 크리스마스마켓(12/24~27)을 즐길 수 있다.",
+      pick: true,
+      url: "https://mediahub.seoul.go.kr/archives/2020167",
+      note: "공식 누리집 https://www.winterfestival.co.kr/",
+      checkedAt: "2026-12-06"
+    },
+    {
       id: "20261212-clap-picturebook-concert",
       title: "ACI 키즈 콘서트 〈클랩 그림책 콘서트〉 Ⅴ",
       category: "show",
@@ -431,6 +458,54 @@ window.NADRI_EVENTS = {
       summary: "그림책을 음악과 함께 읽어 주는 어린이 콘서트. 아이들이 그림책 이야기를 연주와 노래로 듣는다.",
       url: "https://nol.yanolja.com/ticket/products/26002894",
       checkedAt: "2026-11-22"
+    },
+    {
+      id: "20261212-octonauts-yongin",
+      title: "바다탐험대 옥토넛 시즌4 : 숨겨진 보물을 찾아라! - 용인",
+      category: "show",
+      sido: "경기", city: "용인시 처인구", near: true,
+      place: "용인시문예회관 처인홀",
+      start: "2026-12-12", end: "2026-12-13",
+      time: "12일 11:00·14:00·16:30 / 13일 11:00·14:00 (65분)",
+      age: "24개월 이상",
+      price: "R석 70,000원",
+      applyEnd: "2026-12-12T11:00",
+      applyHow: "NOL티켓 예매. 토요일 공연은 12/11 17시, 일요일 공연은 12/12 11시까지",
+      summary: "애니메이션 '바다탐험대 옥토넛' 캐릭터들이 나오는 가족 뮤지컬. 아이들이 좋아하는 캐릭터의 보물찾기 모험을 무대에서 본다.",
+      pick: true,
+      url: "https://nol.yanolja.com/ticket/products/26012095",
+      checkedAt: "2026-12-06"
+    },
+    {
+      id: "20261212-santa-post-incheon",
+      title: "가족뮤지컬 〈산타우체국〉 - 인천",
+      category: "show",
+      sido: "인천", city: "계양구", near: false,
+      place: "인천어린이과학관 공연장",
+      start: "2026-12-12", end: "2026-12-27",
+      time: "토·일·공휴일 11:30, 14:00, 16:00 / 평일 11:00 (월요일 없음, 55분)",
+      age: "20개월 이상",
+      price: "전석 35,000원",
+      applyHow: "NOL티켓 예매, 관람 10분 전까지 (조기예매 할인은 12/11 예매분까지)",
+      summary: "인천어린이과학관 공연장에서 열리는 크리스마스 가족 뮤지컬. 성탄절 기간 동안 매주 주말 공연한다.",
+      url: "https://nol.yanolja.com/ticket/products/26015283",
+      checkedAt: "2026-12-06"
+    },
+    {
+      id: "20261218-seoul-plaza-skate",
+      title: "서울광장 스케이트장 (2026~2027)",
+      category: "experience",
+      sido: "서울", city: "중구", near: false,
+      place: "서울광장 (시청역 5번 출구)",
+      start: "2026-12-18", end: "2027-02-09",
+      time: "일~목 10:00~21:30 / 금·토 10:00~다음날 00:30 / 12/24·31 10:00~다음날 01:00",
+      age: "2020년생 및 이전 출생자 (스케이트화 180mm부터)",
+      price: "1인 1시간 1,000원 (스케이트·헬멧·무릎보호대 대여 포함, 개장일 무료)",
+      applyStart: "2026-12-11T10:00",
+      applyHow: "네이버 예약(회차당 300명), 매주 월요일 10시에 다음 주 예약 오픈(첫 예약 12/11 10시). 나머지 300명은 현장",
+      summary: "도심 한가운데 서울광장에서 1,000원으로 1시간 스케이트를 타는 겨울 명소. 장비를 모두 빌려 주어 아이와 가볍게 타 보기 좋다.",
+      url: "https://mediahub.seoul.go.kr/archives/2020215",
+      checkedAt: "2026-12-06"
     },
     {
       id: "20261219-suma-winter-festival",
