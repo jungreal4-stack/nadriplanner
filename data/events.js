@@ -25,7 +25,7 @@
  *                 kind   review(후기) | notice(공지) | news(기사) | info(소개) / date  글 작성일 YYYY-MM-DD (선택)
  */
 window.NADRI_EVENTS = {
-  updatedAt: "2026-12-06",
+  updatedAt: "2026-12-13",
   events: [
     {
       id: "20260524-gcm-pizza",
@@ -437,7 +437,6 @@ window.NADRI_EVENTS = {
       start: "2026-12-11", end: "2027-01-31",
       time: "통합 개막식 12/12(토) 18:00 광화문광장",
       summary: "52일간 서울 도심 곳곳에서 열리는 겨울 축제. 개막식에서는 빛 퍼레이드와 점등식을 보고, 기간 중에는 청계천 서울빛초롱축제(포켓몬·쿠키런 빛 조형물), 광화문 마켓(12/11~1/10), 한강 크리스마스마켓(12/24~27)을 즐길 수 있다.",
-      pick: true,
       url: "https://mediahub.seoul.go.kr/archives/2020167",
       note: "공식 누리집 https://www.winterfestival.co.kr/",
       checkedAt: "2026-12-06"
@@ -472,7 +471,6 @@ window.NADRI_EVENTS = {
       applyEnd: "2026-12-12T11:00",
       applyHow: "NOL티켓 예매. 토요일 공연은 12/11 17시, 일요일 공연은 12/12 11시까지",
       summary: "애니메이션 '바다탐험대 옥토넛' 캐릭터들이 나오는 가족 뮤지컬. 아이들이 좋아하는 캐릭터의 보물찾기 모험을 무대에서 본다.",
-      pick: true,
       url: "https://nol.yanolja.com/ticket/products/26012095",
       checkedAt: "2026-12-06"
     },
@@ -504,6 +502,7 @@ window.NADRI_EVENTS = {
       applyStart: "2026-12-11T10:00",
       applyHow: "네이버 예약(회차당 300명), 매주 월요일 10시에 다음 주 예약 오픈(첫 예약 12/11 10시). 나머지 300명은 현장",
       summary: "도심 한가운데 서울광장에서 1,000원으로 1시간 스케이트를 타는 겨울 명소. 장비를 모두 빌려 주어 아이와 가볍게 타 보기 좋다.",
+      pick: true,
       url: "https://mediahub.seoul.go.kr/archives/2020215",
       checkedAt: "2026-12-06"
     },
@@ -519,8 +518,26 @@ window.NADRI_EVENTS = {
       price: "무료",
       applyHow: "사전 예약 없이 현장 참여",
       summary: "재즈 보컬리스트 조운과 연주자들이 뉴올리언스 스타일 재즈를 들려주는 무료 가족 공연. 화성행궁 나들이와 함께 미술관 로비에서 연말 음악을 듣는다.",
+      pick: true,
       url: "https://www.suwon.go.kr/culture/ingCultureView.do?ctrSeqNo=2195",
       checkedAt: "2026-11-29"
+    },
+    {
+      id: "20270106-hanyangdoseong-winter-class",
+      title: "한양도성박물관 2027년 겨울방학 교육",
+      category: "experience",
+      sido: "서울", city: "종로구", near: false,
+      place: "한양도성박물관 (일부 수업은 동대문역사관)",
+      start: "2027-01-06", end: "2027-02-04",
+      time: "옛 지도 속 한양도성: 매주 화·수 14~16시 / 블록으로 배우는 한양도성: 매주 목·금 14~16시",
+      age: "옛 지도 속 한양도성: 초등 (예비)2~3학년 개인 / 블록으로 배우는 한양도성: 초등 (예비)2~6학년 가족(단체)",
+      applyStart: "2026-12-07T10:00",
+      applyEnd: "2026-12-23T16:00",
+      applyHow: "서울시 공공서비스예약 누리집에서 신청",
+      summary: "겨울방학에 한양도성박물관에서 옛 지도를 보며 한양도성을 알아보거나, 가족이 함께 블록으로 한양도성을 쌓아 보며 서울 성곽 역사를 배우는 수업.",
+      url: "https://news.seoul.go.kr/culture/archives/535636",
+      note: "정원·수강료는 안내 페이지에 없음",
+      checkedAt: "2026-12-13"
     }
   ]
 };
