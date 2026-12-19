@@ -25,7 +25,7 @@
  *                 kind   review(후기) | notice(공지) | news(기사) | info(소개) / date  글 작성일 YYYY-MM-DD (선택)
  */
 window.NADRI_EVENTS = {
-  updatedAt: "2026-12-13",
+  updatedAt: "2026-12-20",
   events: [
     {
       id: "20260524-gcm-pizza",
@@ -396,6 +396,7 @@ window.NADRI_EVENTS = {
       price: "전석 35,000원 (기본할인 20,000원)",
       applyHow: "NOL티켓 예매. 월~토 공연은 전날 17시, 일요일 공연은 전날 11시까지",
       summary: "크리스마스를 소재로 한 50분짜리 어린이 뮤지컬. 성탄 주간에는 추가 회차가 있다.",
+      pick: true,
       url: "https://nol.yanolja.com/ticket/products/26015563",
       checkedAt: "2026-12-06"
     },
@@ -502,7 +503,6 @@ window.NADRI_EVENTS = {
       applyStart: "2026-12-11T10:00",
       applyHow: "네이버 예약(회차당 300명), 매주 월요일 10시에 다음 주 예약 오픈(첫 예약 12/11 10시). 나머지 300명은 현장",
       summary: "도심 한가운데 서울광장에서 1,000원으로 1시간 스케이트를 타는 겨울 명소. 장비를 모두 빌려 주어 아이와 가볍게 타 보기 좋다.",
-      pick: true,
       url: "https://mediahub.seoul.go.kr/archives/2020215",
       checkedAt: "2026-12-06"
     },
@@ -518,9 +518,41 @@ window.NADRI_EVENTS = {
       price: "무료",
       applyHow: "사전 예약 없이 현장 참여",
       summary: "재즈 보컬리스트 조운과 연주자들이 뉴올리언스 스타일 재즈를 들려주는 무료 가족 공연. 화성행궁 나들이와 함께 미술관 로비에서 연말 음악을 듣는다.",
-      pick: true,
       url: "https://www.suwon.go.kr/culture/ingCultureView.do?ctrSeqNo=2195",
       checkedAt: "2026-11-29"
+    },
+    {
+      id: "20261219-hangang-bomon",
+      title: "봄ON한강 (2026 겨울 한강페스티벌)",
+      category: "family",
+      sido: "서울", city: "영등포구", near: false,
+      place: "여의도한강공원 이벤트 광장 일대",
+      start: "2026-12-19", end: "2026-12-27",
+      time: "13:00~20:00 (찹쌀떡 만들기·떡메치기 12/19~20, 25~27 15:00~17:00)",
+      age: "제한 없음",
+      price: "무료",
+      applyHow: "사전예약 없이 현장 참여. 찹쌀떡 만들기는 하루 100명 현장 선착순(SNS 게시 필요)",
+      summary: "한강공원에 세운 대형 돔(포토돔·휴식돔)에서 쉬고 사진을 찍는 겨울 쉼터. 주말에는 아이와 떡메치기를 하고 과일 찹쌀떡을 직접 만들어 본다.",
+      url: "https://gov.seoul.go.kr/festa/hangang/y2026/programs?article=47348",
+      note: "시간당 5mm 이상 비 예보나 한파·대설 특보 시 취소될 수 있음",
+      checkedAt: "2026-12-20"
+    },
+    {
+      id: "20261226-hangang-kite-festival",
+      title: "한강바람축제 (2026 겨울 한강페스티벌)",
+      category: "experience",
+      sido: "서울", city: "영등포구", near: false,
+      place: "여의도한강공원 한강버스 선착장 옆",
+      start: "2026-12-26", end: "2026-12-27",
+      time: "13:00~18:00",
+      price: "무료",
+      applyStart: "2026-12-11",
+      applyHow: "소망 연 만들기는 서울시 공공서비스예약 선착순(하루 300명). 오래 연 날리기 대회는 당일 현장 선착순 30명",
+      summary: "붉은 양 모양 가오리연을 직접 만들어 새해 소원을 적고 한강에서 날려 보는 연 축제. 대형 양 풍선연과 100개 줄연 퍼포먼스도 본다.",
+      pick: true,
+      url: "https://mediahub.seoul.go.kr/archives/2020324",
+      note: "예약 페이지 https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261209153824159053 (마감 시각은 안내 기사에 없음)",
+      checkedAt: "2026-12-20"
     },
     {
       id: "20270106-hanyangdoseong-winter-class",
