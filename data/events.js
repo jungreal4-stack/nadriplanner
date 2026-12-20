@@ -280,6 +280,19 @@ window.NADRI_EVENTS = {
       checkedAt: "2026-11-10"
     },
     {
+      id: "20261117-dima-baekje-kids-museum",
+      title: "서울백제어린이박물관 특별전 《DIMA: 아기 매머드 디마와 함께하는 빙하기 탐험》",
+      category: "exhibit",
+      sido: "서울", city: "송파구", near: true,
+      place: "서울백제어린이박물관 (올림픽공원 안)",
+      start: "2026-11-17", end: "2027-03-07",
+      applyHow: "평일 자율관람(예약 없음). 주말·공휴일은 회차제로 서울시 공공서비스예약 사전예약 권장(현장 접수도 있음)",
+      summary: "1977년 시베리아에서 발견된 아기 매머드 '디마'를 따라 탐험대원이 되어 매머드 흔적을 쫓으며 빙하기 자연과 생태를 배우는 어린이 체험형 전시.",
+      url: "https://baekjemuseum.seoul.go.kr/dreamvillage/board/notice/index.jsp?boardid=SDM0401000000&mmode=content&mpid=SDM0401000000&pid=23671&skin=notice",
+      note: "운영시간·관람료는 안내 페이지에 없음",
+      checkedAt: "2026-12-20"
+    },
+    {
       id: "20261121-kkomabyeol-treasure",
       title: "꼬마별이 만든 보물성",
       category: "show",
@@ -396,7 +409,6 @@ window.NADRI_EVENTS = {
       price: "전석 35,000원 (기본할인 20,000원)",
       applyHow: "NOL티켓 예매. 월~토 공연은 전날 17시, 일요일 공연은 전날 11시까지",
       summary: "크리스마스를 소재로 한 50분짜리 어린이 뮤지컬. 성탄 주간에는 추가 회차가 있다.",
-      pick: true,
       url: "https://nol.yanolja.com/ticket/products/26015563",
       checkedAt: "2026-12-06"
     },
@@ -428,6 +440,21 @@ window.NADRI_EVENTS = {
       summary: "버스킹 사전공연, 경기소년소녀합창단 공연을 보고 다 함께 대형 성탄트리에 불을 켜는 행사. 참석 시민 100명에게 점등식용 대형 야광봉을 나눠 준다.",
       url: "https://www.suwon.go.kr/culture/ingCultureView.do?ctrSeqNo=2194",
       checkedAt: "2026-11-29"
+    },
+    {
+      id: "20261211-mummy-exhibit-sac",
+      title: "고대 이집트 특별전 《미라, 봉인된 신비》",
+      category: "exhibit",
+      sido: "서울", city: "서초구", near: true,
+      place: "예술의전당 서울서예박물관 (남부터미널역 5번 출구)",
+      start: "2026-12-11", end: "2027-04-11",
+      time: "10:00~19:00 (입장·매표 마감 18:00), 매주 월요일 휴관",
+      age: "전체",
+      price: "어린이 15,000원, 청소년 17,000원, 성인 22,000원",
+      applyHow: "네이버 예약, 카카오톡 예약하기, 인터파크, 티켓링크 또는 현장 매표소",
+      summary: "미국 브루클린박물관 소장 고대 이집트 진품 유물로 꾸민 특별전. 실제 미라와 유물을 보며 고대 이집트 사람들의 일상과 사후세계를 알아본다.",
+      url: "https://egypt.enapartners.com/",
+      checkedAt: "2026-12-20"
     },
     {
       id: "20261211-seoul-winter-festival",
@@ -522,6 +549,23 @@ window.NADRI_EVENTS = {
       checkedAt: "2026-11-29"
     },
     {
+      id: "20261219-seongnam-tancheon-skate",
+      title: "성남 탄천 야외스케이트장·성남종합운동장 얼음썰매장 (2026~2027)",
+      category: "local",
+      sido: "경기", city: "성남시 분당구·중원구", near: true,
+      place: "탄천종합운동장 정문 앞 탄천변(스케이트장·민속썰매장) / 성남종합운동장 주차장(얼음썰매장)",
+      start: "2026-12-19", end: "2027-02-14",
+      time: "평일 10:00~18:30, 주말·공휴일 10:00~20:00 (회차당 60분, 사이 정빙 30분)",
+      age: "스케이트장·얼음썰매장 만 36개월 이상(만 7세 이하 보호자 관리), 민속썰매장 제한 없음(보호자 동반)",
+      price: "회차당 1,000원 (입장·장비 대여 포함), 운동장 주차 4시간 무료",
+      applyHow: "매주 월요일 10:00 다음 주 온라인 예약 오픈(회차당 온라인 90명 + 현장 40~50명, 1인 회차당 5매·2회차까지)",
+      summary: "집 가까운 탄천변 야외 스케이트장과 얼음썰매장에서 1,000원으로 한 시간씩 스케이트와 썰매를 탄다. 장비는 모두 빌려 준다.",
+      pick: true,
+      url: "https://ggzine.com/18183",
+      note: "공식 안내 https://seongnam-winter.imweb.me/19 (이 환경에서 접속 차단, 지역 매체 기사로 확인). 문의 스케이트장 031-725-7178, 썰매장 031-739-6749",
+      checkedAt: "2026-12-20"
+    },
+    {
       id: "20261219-hangang-bomon",
       title: "봄ON한강 (2026 겨울 한강페스티벌)",
       category: "family",
@@ -535,6 +579,23 @@ window.NADRI_EVENTS = {
       summary: "한강공원에 세운 대형 돔(포토돔·휴식돔)에서 쉬고 사진을 찍는 겨울 쉼터. 주말에는 아이와 떡메치기를 하고 과일 찹쌀떡을 직접 만들어 본다.",
       url: "https://gov.seoul.go.kr/festa/hangang/y2026/programs?article=47348",
       note: "시간당 5mm 이상 비 예보나 한파·대설 특보 시 취소될 수 있음",
+      checkedAt: "2026-12-20"
+    },
+    {
+      id: "20261225-gcm-hello-christmas",
+      title: "경기도어린이박물관 성탄절 특별행사 '안녕, 크리스마스'",
+      category: "family",
+      sido: "경기", city: "용인시 기흥구", near: true,
+      place: "경기도어린이박물관 (트리 만들기 2층 교육실, 소원 포토존 1층 로비)",
+      start: "2026-12-25", end: "2026-12-27",
+      time: "트리 만들기 12/25 11:30·12:30·14:30·15:30 (40분) / 소원 적기 12/25~27 10:30~13:00, 14:30~17:00",
+      age: "트리 만들기 만 3세 이상 어린이와 보호자, 회차당 6팀(팀당 최대 4명)",
+      price: "무료",
+      applyStart: "2026-12-18",
+      applyEnd: "2026-12-25",
+      applyHow: "트리 만들기는 지지씨 멤버스 사전 신청 + 박물관 관람 예약 둘 다 필요(체험일 7일 전부터). 소원 적기는 현장 참여",
+      summary: "화분에 살아 있는 나무를 심고 장식해 가족 크리스마스트리를 만든다. 로비에서는 소원을 적어 트리에 붙이면 산타가 포춘쿠키를 준다.",
+      url: "https://gcm.ggcf.kr/events/147",
       checkedAt: "2026-12-20"
     },
     {
@@ -555,6 +616,39 @@ window.NADRI_EVENTS = {
       checkedAt: "2026-12-20"
     },
     {
+      id: "20270102-winter-health-challenge",
+      title: "서울윈터페스티벌 '전통놀이와 함께하는 시민 건강 챌린지'",
+      category: "local",
+      sido: "서울", city: "종로구", near: false,
+      place: "광화문광장 잔디마당",
+      start: "2027-01-02", end: "2027-01-10",
+      time: "주말 10:30~12:00, 평일 14:30~16:00",
+      applyStart: "2026-12-17",
+      applyEnd: "2027-01-09",
+      applyHow: "서울윈터페스티벌 누리집 프로그램 페이지에서 참여 신청",
+      summary: "새해 첫 주 광화문광장에서 제기차기, 줄넘기 같은 전통놀이를 하며 가족이 함께 몸을 움직이는 시민 참여 프로그램.",
+      url: "https://www.winterfestival.co.kr/program-special",
+      note: "대상·참가비는 안내 페이지에 없음",
+      checkedAt: "2026-12-20"
+    },
+    {
+      id: "20270105-geomdan-prehistory-winter-class",
+      title: "검단선사박물관 겨울방학 교육 '왈강달강 석기 장인'",
+      category: "experience",
+      sido: "인천", city: "검단구", near: false,
+      place: "검단선사박물관",
+      start: "2027-01-05", end: "2027-01-12",
+      time: "1/5(화)·1/12(화) 10:00~12:00, 14:00~16:00",
+      age: "2027년 초등 입학 예정~초등 2학년(2018~2020년생), 회당 12명, 아이 혼자 참여",
+      price: "무료",
+      applyStart: "2026-12-30T10:00",
+      applyHow: "인천시 홈페이지 통합예약 선착순(회원 로그인 필요). 1/5분은 12/30 10시, 1/12분은 1/6 10시 오픈",
+      summary: "선사시대 이야기를 듣고 점토로 석기 모양 작품을 만들어 보는 겨울방학 교육. 2018년생까지 신청할 수 있다.",
+      url: "https://www.incheon.go.kr/museum/MU060104/3098570",
+      note: "신청 마감 시각은 안내에 없음",
+      checkedAt: "2026-12-20"
+    },
+    {
       id: "20270106-hanyangdoseong-winter-class",
       title: "한양도성박물관 2027년 겨울방학 교육",
       category: "experience",
@@ -565,11 +659,12 @@ window.NADRI_EVENTS = {
       age: "옛 지도 속 한양도성: 초등 (예비)2~3학년 개인 / 블록으로 배우는 한양도성: 초등 (예비)2~6학년 가족(단체)",
       applyStart: "2026-12-07T10:00",
       applyEnd: "2026-12-23T16:00",
-      applyHow: "서울시 공공서비스예약 누리집에서 신청",
+      price: "무료",
+      applyHow: "서울시 공공서비스예약 선착순. 블록 수업은 보호자 포함 팀당 최대 4명, 8팀 (https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261127140751394284)",
       summary: "겨울방학에 한양도성박물관에서 옛 지도를 보며 한양도성을 알아보거나, 가족이 함께 블록으로 한양도성을 쌓아 보며 서울 성곽 역사를 배우는 수업.",
       url: "https://news.seoul.go.kr/culture/archives/535636",
-      note: "정원·수강료는 안내 페이지에 없음",
-      checkedAt: "2026-12-13"
+      note: "옛 지도 수업 정원은 안내 페이지에 없음. 예약 페이지에 '예약마감'으로 보일 때가 있어 신청 전 확인 필요",
+      checkedAt: "2026-12-20"
     }
   ]
 };
