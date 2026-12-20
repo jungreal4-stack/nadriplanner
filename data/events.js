@@ -398,6 +398,31 @@ window.NADRI_EVENTS = {
       checkedAt: "2026-11-22"
     },
     {
+      id: "20261128-koreanfolk-winter-festival",
+      title: "한국민속촌 겨울 축제 '설레는 신비마을, 정령들의 초대'",
+      category: "festival",
+      sido: "경기", city: "용인시 기흥구", near: true,
+      place: "한국민속촌",
+      start: "2026-11-28", end: "2027-01-24",
+      summary: "조선시대 마을을 배경으로 한 한국민속촌 겨울 축제. 아이가 마을을 돌며 겨울맞이 미션과 캐릭터 체험을 하고, 해가 지면 조명 포토존을 구경한다.",
+      url: "https://www.koreanfolk.co.kr/home/promotion/event/69",
+      note: "공식 페이지에는 기간만 있음. 운영시간·입장료는 민속촌 누리집 이용 안내 확인. 세부 프로그램은 드라이브 정리 자료 기준",
+      checkedAt: "2026-12-20"
+    },
+    {
+      id: "20261128-sac-the-gift-christmas",
+      title: "예술의전당 크리스마스 축제 〈The GIFT: 크리스마스 소동〉",
+      category: "festival",
+      sido: "서울", city: "서초구", near: true,
+      place: "예술의전당 음악광장·미술광장 일대",
+      start: "2026-11-28", end: "2026-12-31",
+      time: "야외 트리·오브제 상시, 야간 점등 23:00까지, 매주 월요일 제외 / 12/26(토) 공연 13:30 합창, 16:30 인형극(음악광장 트리존)",
+      summary: "예술의전당 광장을 크리스마스 트리와 요정 오브제로 꾸민 축제. '산타의 소망상자'에 소원을 넣고, 공연일(12/25·26)에는 숨은 요정 찾기와 야외 합창·인형극을 본다.",
+      url: "https://www.sac.or.kr/site/main/board/pressrelease/319678",
+      note: "요금·예약 안내 없음(야외 자유 관람). 숨은 요정 찾기 기념품은 공연일 하루 선착순 200명",
+      checkedAt: "2026-12-20"
+    },
+    {
       id: "20261201-christmas-daesodong-suwon",
       title: "어린이뮤지컬 크리스마스대소동 (수원)",
       category: "show",
@@ -411,6 +436,23 @@ window.NADRI_EVENTS = {
       summary: "크리스마스를 소재로 한 50분짜리 어린이 뮤지컬. 성탄 주간에는 추가 회차가 있다.",
       url: "https://nol.yanolja.com/ticket/products/26015563",
       checkedAt: "2026-12-06"
+    },
+    {
+      id: "20261201-incheon-park-woodcraft",
+      title: "인천대공원 목재문화체험장 '은행나무공방' 12월 목공 체험",
+      category: "experience",
+      sido: "인천", city: "남동구", near: false,
+      place: "인천대공원 목재문화체험장 1층",
+      start: "2026-12-01", end: "2026-12-31",
+      time: "화~일 하루 3회 10:00, 13:30, 15:30 (90분)",
+      age: "초등학생~성인 (초1~3학년은 보호자 동반, 보호자는 인원에 미포함), 회당 20명",
+      price: "체험료 2,000원 + 재료비(실비)",
+      applyStart: "2026-11-18T09:00",
+      applyEnd: "2026-12-31T23:00",
+      applyHow: "인천시 온라인통합예약 또는 방문 접수, 선착순. 신청 후 12시간 안에 장바구니에서 결제해야 확정",
+      summary: "수공구와 전동공구를 직접 써서 생활소품이나 작은 DIY 가구를 만드는 90분 목공 체험. 저학년은 보호자와 함께 만든다.",
+      url: "https://www.incheon.go.kr/res/RE030101/lnbnsExprnView?resveGroupSn=134&resveProgrmSeCode=E&progrmSn=1854&curPage=1",
+      checkedAt: "2026-12-20"
     },
     {
       id: "20261205-matchgirl-seongnam",
