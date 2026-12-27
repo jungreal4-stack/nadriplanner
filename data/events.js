@@ -25,7 +25,7 @@
  *                 kind   review(후기) | notice(공지) | news(기사) | info(소개) / date  글 작성일 YYYY-MM-DD (선택)
  */
 window.NADRI_EVENTS = {
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-27",
   events: [
     {
       id: "20260524-gcm-pizza",
@@ -455,6 +455,20 @@ window.NADRI_EVENTS = {
       checkedAt: "2026-12-20"
     },
     {
+      id: "20261201-gcm-seaquarium",
+      title: "경기도어린이박물관 틈새전시 국립해양생물자원관 <찾아가는 씨큐리움>",
+      category: "exhibit",
+      sido: "경기", city: "용인시 기흥구", near: true,
+      place: "경기도어린이박물관 내외부 틈새 전시 공간",
+      start: "2026-12-01", end: "2027-02-28",
+      age: "영아·유아·초등",
+      price: "전시 무료 (박물관 관람 예약 필요)",
+      applyHow: "박물관 입장권은 관람일 7일 전부터 지지씨 멤버스 예매",
+      summary: "국립해양생물자원관과 함께 바다거북과 해양 생물 이야기를 어린이 눈높이로 보여 주는 이동 전시. 박물관 상설 체험과 함께 둘러보기 좋다.",
+      url: "https://gcm.ggcf.kr/exhibitions/128",
+      checkedAt: "2026-12-27"
+    },
+    {
       id: "20261205-matchgirl-seongnam",
       title: "2026 겨울특집 가족 뮤지컬 〈성냥팔이소녀〉 - 성남",
       category: "show",
@@ -602,7 +616,6 @@ window.NADRI_EVENTS = {
       price: "회차당 1,000원 (입장·장비 대여 포함), 운동장 주차 4시간 무료",
       applyHow: "매주 월요일 10:00 다음 주 온라인 예약 오픈(회차당 온라인 90명 + 현장 40~50명, 1인 회차당 5매·2회차까지)",
       summary: "집 가까운 탄천변 야외 스케이트장과 얼음썰매장에서 1,000원으로 한 시간씩 스케이트와 썰매를 탄다. 장비는 모두 빌려 준다.",
-      pick: true,
       url: "https://ggzine.com/18183",
       note: "공식 안내 https://seongnam-winter.imweb.me/19 (이 환경에서 접속 차단, 지역 매체 기사로 확인). 문의 스케이트장 031-725-7178, 썰매장 031-739-6749",
       checkedAt: "2026-12-20"
@@ -652,7 +665,6 @@ window.NADRI_EVENTS = {
       applyStart: "2026-12-11",
       applyHow: "소망 연 만들기는 서울시 공공서비스예약 선착순(하루 300명). 오래 연 날리기 대회는 당일 현장 선착순 30명",
       summary: "붉은 양 모양 가오리연을 직접 만들어 새해 소원을 적고 한강에서 날려 보는 연 축제. 대형 양 풍선연과 100개 줄연 퍼포먼스도 본다.",
-      pick: true,
       url: "https://mediahub.seoul.go.kr/archives/2020324",
       note: "예약 페이지 https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261209153824159053 (마감 시각은 안내 기사에 없음)",
       checkedAt: "2026-12-20"
@@ -674,6 +686,36 @@ window.NADRI_EVENTS = {
       checkedAt: "2026-12-20"
     },
     {
+      id: "20270102-seoul-new-year-bok-nori",
+      title: "서울윈터페스티벌 새해맞이 '새해 복 놀이'",
+      category: "local",
+      sido: "서울", city: "종로구", near: false,
+      place: "광화문광장 잔디마당",
+      start: "2027-01-02",
+      time: "14:00",
+      summary: "광화문광장에서 판굿과 단심줄놀이로 새해 복을 비는 전통 공연을 보는 새해 첫 주말 행사. 같은 날 오전에는 전통놀이 건강 챌린지도 열린다.",
+      pick: true,
+      url: "https://www.winterfestival.co.kr/program-special",
+      note: "요금·신청 안내 없음(관람형)",
+      checkedAt: "2026-12-27"
+    },
+    {
+      id: "20270102-sulm-ompang-2027",
+      title: "서울생활사박물관 어린이체험실 '옴팡' 2027 개인 관람",
+      category: "experience",
+      sido: "서울", city: "노원구", near: false,
+      place: "서울생활사박물관 어린이체험실",
+      start: "2027-01-02", end: "2027-12-31",
+      time: "회차당 120분: 09:40(금·주말·공휴일만 개인), 13:00, 15:30 / 월요일·1월 1일 휴관",
+      age: "보호자 동반 유아·어린이 (권장 36개월 이상~초등학생)",
+      price: "무료",
+      applyHow: "서울시 공공서비스예약, 관람일 14일 전 09:00~전날 23:00(아이디당 보호자 포함 2~5명). 당일은 현장 회차당 30명 선착순",
+      summary: "옛 서울 사람들의 생활을 놀이와 체험으로 배우는 어린이 체험실. 1월 2일부터 2027년 개인 관람이 시작된다.",
+      pick: true,
+      url: "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261124094217488897",
+      checkedAt: "2026-12-27"
+    },
+    {
       id: "20270105-geomdan-prehistory-winter-class",
       title: "검단선사박물관 겨울방학 교육 '왈강달강 석기 장인'",
       category: "experience",
@@ -689,6 +731,23 @@ window.NADRI_EVENTS = {
       url: "https://www.incheon.go.kr/museum/MU060104/3098570",
       note: "신청 마감 시각은 안내에 없음",
       checkedAt: "2026-12-20"
+    },
+    {
+      id: "20270105-guui-arisu-winter",
+      title: "구의아리수정수센터 겨울방학 '우리가족 아리수 탐구생활'",
+      category: "experience",
+      sido: "서울", city: "광진구", near: false,
+      place: "구의아리수정수센터",
+      start: "2027-01-05", end: "2027-02-26",
+      age: "예비 초1~예비 초4 자녀 동반 가족은 실내 '아리수 탐정단'",
+      price: "무료",
+      applyStart: "2026-12-24",
+      applyEnd: "2027-02-19",
+      applyHow: "서울시 공공서비스예약 신청 후 심사(1회 2~5명), 이용일 2일 전 00시 마감. 확정 후 보안서약서·명단 제출",
+      summary: "서울 근대 상수도 유산인 구의정수장에서 가족이 함께 수돗물 아리수가 만들어지는 과정을 탐구하는 겨울방학 프로그램.",
+      url: "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261223104907452086",
+      note: "회차별 날짜·시간은 예약 페이지에서 선택. 2월분 접수는 1월 셋째 주 오픈",
+      checkedAt: "2026-12-27"
     },
     {
       id: "20270106-hanyangdoseong-winter-class",
@@ -707,6 +766,123 @@ window.NADRI_EVENTS = {
       url: "https://news.seoul.go.kr/culture/archives/535636",
       note: "옛 지도 수업 정원은 안내 페이지에 없음. 예약 페이지에 '예약마감'으로 보일 때가 있어 신청 전 확인 필요",
       checkedAt: "2026-12-20"
+    },
+    {
+      id: "20270109-moka-little-writers",
+      title: "현대어린이책미술관 2027 겨울방학 'Little Writers! : 엉뚱한 이야기'",
+      category: "experience",
+      sido: "경기", city: "성남시 분당구", near: true,
+      place: "현대어린이책미술관 교육실 (판교)",
+      start: "2027-01-09", end: "2027-01-30",
+      time: "1/9, 1/16, 1/23, 1/30 토요일 15:30~17:00 (총 4회)",
+      age: "초등 1~4학년, 정원 8명",
+      price: "250,000원 (그림책 1권 제작 포함)",
+      applyHow: "미술관 누리집 온라인 신청·결제(12/27 '신청가능'), 선착순",
+      summary: "일러스트레이터와 4주 동안 색지 콜라주로 엉뚱한 이야기를 만들어 나만의 그림책 한 권을 완성하는 수업.",
+      url: "https://www.hmoka.org/mobile/programs/theme2/view.do?edu_seq=1499&page=1&st_cd=480",
+      checkedAt: "2026-12-27"
+    },
+    {
+      id: "20270109-buramsan-butterfly-nature-lab",
+      title: "불암산나비정원 네이쳐 LAB '겨울잠을 자는 동물들'",
+      category: "experience",
+      sido: "서울", city: "노원구", near: false,
+      place: "불암산나비정원 2층 프로그램실",
+      start: "2027-01-09", end: "2027-02-27",
+      time: "매주 토요일 14:00~15:00",
+      age: "유치원(만 4세반)~초등 저학년, 정원 8명, 아이만 참여",
+      price: "1인 10,000원",
+      applyStart: "2026-12-14T09:00",
+      applyEnd: "2027-02-26T23:00",
+      applyHow: "서울시 공공서비스예약 선착순, 이용 전날 23시 마감(현장·당일 접수 불가)",
+      summary: "곤충과 동물이 겨울잠을 자는 방법을 배우고, 겨울잠 자는 동물을 색칠하고 찾아보는 놀이형 생태 체험.",
+      url: "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261211183623485512",
+      note: "본문은 1/3부터, 이용기간 칸은 1/9부터로 다르게 적혀 있음",
+      checkedAt: "2026-12-27"
+    },
+    {
+      id: "20270112-seoul-museum-family-trip",
+      title: "서울역사박물관 '2027년 우리 가족 박물관 여행' (9~16회차)",
+      category: "experience",
+      sido: "서울", city: "종로구", near: false,
+      place: "서울역사박물관",
+      start: "2027-01-12", end: "2027-01-15",
+      time: "오후 회차가 초등 1~3학년 수준(시간은 예약 페이지 확인)",
+      age: "초등학생 동반 가족 (미취학·중고생 불가), 회차당 15팀",
+      price: "무료",
+      applyStart: "2026-12-29T10:00",
+      applyEnd: "2027-01-03T17:00",
+      applyHow: "서울시 공공서비스예약 선착순, 아이디당 1팀·1회차",
+      summary: "초등학생 자녀와 보호자가 시청각 교육, 전시 관람, 체험 활동으로 조선 육조거리의 역사를 함께 배우는 겨울방학 가족 교육.",
+      url: "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261218134211220455",
+      checkedAt: "2026-12-27"
+    },
+    {
+      id: "20270112-seoul-forest-winter-buds",
+      title: "서울숲 '(미션, 놀이로 알아보는) 겨울눈이 궁금해'",
+      category: "family",
+      sido: "서울", city: "성동구", near: false,
+      place: "서울숲 커뮤니티센터 1층 프로그램실",
+      start: "2027-01-12", end: "2027-01-19",
+      time: "1/12, 1/19 화요일 15:00~16:30",
+      age: "6세 이상 어린이와 보호자, 정원 12명(1회 2~4명)",
+      price: "1,000원",
+      applyStart: "2026-12-25T09:00",
+      applyEnd: "2027-01-18T16:00",
+      applyHow: "서울시 공공서비스예약 선착순, 이용 전날 16시 마감",
+      summary: "겨울을 견디는 꽃눈과 잎눈을 찾아보고, 겨울눈 놀이를 한 뒤 나만의 겨울눈 액자를 만드는 가족 생태 프로그램.",
+      url: "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261221170615197580",
+      checkedAt: "2026-12-27"
+    },
+    {
+      id: "20270115-kintex-boardgame-family-park",
+      title: "코리아보드게임즈 패밀리 파크 2027",
+      category: "festival",
+      sido: "경기", city: "고양시 일산서구", near: false,
+      place: "킨텍스 전시홀 10A",
+      start: "2027-01-15", end: "2027-01-24",
+      time: "10:00~18:00",
+      age: "36개월 이상 유료(성인과 같은 요금), 어린이는 보호자 동반 필수",
+      price: "슈퍼 얼리버드(~1/3) 평일 11,000원·주말 14,300원 / 얼리버드(1/4~14) 13,200·16,500원 / 현장 22,000원 / 15시 이후 10,000원",
+      applyEnd: "2027-01-03",
+      applyHow: "온라인 사전 예매(슈퍼 얼리버드 할인 1/3까지). 주최 koreaboardgames.com",
+      summary: "킨텍스 넓은 실내에서 보드게임, 그래비트랙스, 큐브, 퍼즐 등 테마존을 하루 종일 체험하는 가족 실내 놀이 축제.",
+      url: "https://www.kintex.com/web/ko/event/view.do?seq=26091610",
+      note: "applyEnd는 슈퍼 얼리버드 할인 마감일",
+      checkedAt: "2026-12-27"
+    },
+    {
+      id: "20270116-inmm-winter-family-sea",
+      title: "국립인천해양박물관 겨울방학 가족교육 '나의 바다' (주말)",
+      category: "family",
+      sido: "인천", city: "제물포구", near: false,
+      place: "국립인천해양박물관",
+      start: "2027-01-16", end: "2027-01-30",
+      time: "1/16, 1/23, 1/30 토요일 10:30~11:30, 14:00~15:00",
+      age: "초등학생 동반 가족(보호자 포함 인원으로 신청)",
+      price: "무료",
+      applyStart: "2026-12-03",
+      applyEnd: "2027-01-28",
+      applyHow: "박물관 누리집 온라인 예약(대기 최대 6명). 취소는 교육 2일 전 17시까지",
+      summary: "테마전 '우리 곁의 바다'와 연계해 가족이 바다 이야기를 나누고, 메시지 월을 꾸미고 주꾸미 그물 모빌을 만드는 60분 교육.",
+      url: "https://www.inmm.or.kr/ko/place/education/view.do?menuSeq=3579&placeSeq=168",
+      checkedAt: "2026-12-27"
+    },
+    {
+      id: "20270117-njp-family-workshop-pixel",
+      title: "백남준아트센터 가족 워크숍 '별, 픽셀 조립하기'",
+      category: "experience",
+      sido: "경기", city: "용인시 기흥구", near: true,
+      place: "백남준아트센터 랜덤액세스홀",
+      start: "2027-01-17", end: "2027-01-24",
+      time: "1/17, 1/24 하루 2회 (회당 90분, 시간은 신청 페이지 확인)",
+      age: "초등학생 동반 가족",
+      price: "무료",
+      applyHow: "지지씨 멤버스 사전 신청 (http://members.ggcf.kr/events/3657)",
+      summary: "작가와 함께 백남준 작품 속 모양을 찾아 그리고, 투명 아크릴 조각과 픽셀 도형으로 가족만의 그림을 완성하는 전시 연계 워크숍.",
+      url: "https://njp.ggcf.kr/events/439",
+      note: "신청 기간·정원은 안내 페이지에 없음",
+      checkedAt: "2026-12-27"
     }
   ]
 };
